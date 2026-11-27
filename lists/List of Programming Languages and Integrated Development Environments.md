@@ -20,6 +20,10 @@ Then PM an administrator so they can be removed, or updated with the correct inf
 
 For a list of other BASIC langauges not listed here. Please see checkout **JohnBlood's** [*awesom-basic*](https://github.com/JohnBlood/awesome-basic?tab=readme-ov-file) github repository. Please note that there maybe dead links on the awesom-basic github repository.
 
+[**AMOS 3D Pro**](https://blackcreepycat.itch.io/amos-pro-3d) (*Browser*)  
+**AMOS 3D Pro** is a modern web engine and JavaScript adaptation of the classic AMOS Professional and AMOS 3D BASIC programming languages, created by CreepyCat. Currently in an Alpha release that includes roughly 90% of the original commands, it allows users to write and publish retro-style games online via HTML5. Additionally, a paid version includes the source code, a Win32 IDE executable, and a compiler to build stand alone Windows .EXE files.
+</br></br>
+
 [**AppGameKit**](https://appgamekit.com/) (*Windows & macOS*)  
 **App Game Kit** developed by [*The Game Creators*](https://en.wikipedia.org/wiki/The_Game_Creators). Is an easy to learn game development language and engine, which is ideal for beginners, hobbyists and Indie developers from the **Game Creators**. Games can be written in either a dialect of [*BASIC*](https://en.wikipedia.org/wiki/BASIC), which will be run in as an interpreted language, or written in C++ where it can be compiled directly into machine code for maximum performance.
 </br></br>
@@ -29,8 +33,24 @@ For a list of other BASIC langauges not listed here. Please see checkout **JohnB
 *Requires third-party tools and software development kits.*
 </br></br>
 
+[**BambooBasic**](https://www.bamboobasic.org/) (*Windows & Linux*)  
+**BambooBasic** is a modern, BlitzBasic-inspired retro BASIC programming language designed for creating games, GUI applications, and utilities. It transpiles source code into C++ (compiled via G++ into native 64-bit desktop executables) or into JavaScript to run directly in web browsers. The language supports modern graphics APIs including DirectX 12, Vulkan, WebGPU, and WebGL2, allowing developers to build both 2D and depth-buffered 3D-in-2D applications. It also comes bundled with an integrated development environment featuring a debugger, a visual GUI designer, audio/networking libraries, and custom shader support.
+</br></br>
+
+[**BazzBasic**](https://ekbass.github.io/BazzBasic/) (*Windows*)  
+BazzBasic is a free, open-source BASIC interpreter for Windows x64 built with .NET 10 and SDL2. Designed to make learning to program easy and fun, it blends classic BASIC spirit with modern features—supporting everything from text adventures and 3D graphics (such as raycasters) to networking, mice, game controllers, and command-line tool execution via SHELL. It comes in a portable, beginner-friendly package with a built-in IDE (BazzBasic-IDE.exe) that requires no installation or dependency setup, alongside guides, examples, and an AI-ready SKILL.md file to help users start coding right away.
+</br></br>
+
 [**BBCSDL**](https://www.bbcbasic.co.uk/bbcsdl/index.html) (*Windows, macOS & Linux*)  
 **BBCSDL** is a modern implementation of the [*BBC BASIC*](https://en.wikipedia.org/wiki/BBC_BASIC) programming language found on the [*Acorn BBC Micro computer*](https://en.wikipedia.org/wiki/BBC_Micro) created by Richard T. Russell. It's targeted for a number of devices from desktops to mobiles and web browsers.
+</br></br>
+
+[**Blitz3D Pro**](https://blackcreepycat.itch.io/blitz-3d-pro) (*Browser*)  
+**Blitz3D Pro** is a browser-based revival of the classic Blitz3D and BlitzPlus BASIC programming languages. It features a complete online integrated development environment (IDE) with a debugger, profiler, and GUI builder, requiring no installation, login, or tracking. Developers can write 2D and 3D applications using classic BASIC syntax alongside BLAST, a built-in scripting language for animations and visual effects. Completed projects can be exported directly as stand alone HTML files, folders, or zip archives to share or publish easily.
+</br></br>
+
+[**BlitzLLVM**](https://xaymar.itch.io/blitzllvm) (*Windows, macOS & Linux*)  
+**BlitzLLVM** is a free and open-source compiler and runtime designed as a drop-in replacement for classic BlitzBasic, Blitz3D, and BlitzPlus programs. It maintains the easy-to-learn BASIC syntax of the originals while compiling code into fast, native executables via LLVM and rendering graphics with Vulkan and SDL3. This allows legacy projects to run natively on modern Windows, Linux, and macOS systems (across x86-64 and arm64 architectures) without needing emulation or code changes. Additionally, it updates the classic toolset with modern file format support (like WebP, glTF, and MP4), improved error reporting, and hot-plug input device handling.
 </br></br>
 
 [**BlitzMax-NG**](https://blitzmax.org/) (*Windows, macOS & Linux*)  
@@ -61,8 +81,16 @@ CyberBasic & CyberBasic 2 is an open-source dialect of the Basic programming lan
 [***NS Basic/Appstudio***](https://en.wikipedia.org/wiki/NS_Basic) is a Visual Basic 6 like language tool stack that can create mobile and web application. It also supports programming in java.
 </br></br>
 
+[**Objo**](https://objo.dev/) (*Windows, macOS & Linux*)  
+**Objo** is a modern, statically typed, object-oriented programming language designed with a clean, readable BASIC-like syntax. Created by Pettet Industries Ltd, it serves as the core language for Objo Studio, a cross-platform rapid application development (RAD) environment positioned as a modern alternative to tools like Visual Basic, Xojo, and WINDEV
+</br></br>
+
 [**PureBasic**](https://www.purebasic.com/) (*Windows, macOS & Linux*)  
 [***PureBasic***](https://en.wikipedia.org/wiki/PureBasic) is a cross platform procedural BASIC programming is a language created by Fantaisie Software, that generates applications for desktop PC's and Raspberry PI's. It can by used to produce GUI, 2D and 3D application.
+</br></br>
+
+[**RCBasic**](https://www.rcbasic.com/public_html/home.html) (*Windows & Linux*)  
+**RCBasic** is a modern, open-source dialect of the BASIC programming language built for quickly developing 2D and 3D desktop games, interactive applications, and multimedia programs. Designed with a simple, beginner-friendly syntax, it comes with built-in support for graphics, sound, input, and window management. The latest release, RCBasic v4.10, includes a basic debugger and bundles visual development tools like Nirvana2D and Serenity3D to streamline game creation.
 </br></br>
 
 [**SpiderBasic**](https://www.spiderbasic.com/) (*Windows, macOS & Linux*)  
@@ -124,6 +152,7 @@ The **Java** programming language with a C/C++ syntax style for writing cross pl
 
 [**Fil-C**](https://fil-c.org/) (*Linux*)  
 Fil-C is a compatible memory safe C/C++ compiler that works in a similar fashion to rust in that it catches memory issues at compile time.
+</br></br>
 
 [**Go (aka GoLang)**](https://go.dev/) (*Cross Platform*)  
 [***Go***](https://en.wikipedia.org/wiki/Go_(programming_language)) is a high level general purpose programming language with a C-Style syntax. It's main case usage is for cloud and network, command line interfaces and web development.
@@ -144,6 +173,10 @@ The [***LLVM***](https://en.wikipedia.org/wiki/LLVM) Compiler Infrastructure is 
 
 [**OCaml**](https://ocaml.org/) (*Cross Platform*)  
 [***OCaml***](https://en.wikipedia.org/wiki/OCaml) is an object oriented dialect of the [Caml](https://en.wikipedia.org/wiki/Caml) language, which is also a dialect of the [ML programming language](https://en.wikipedia.org/wiki/ML_(programming_language)).
+</br></br>
+
+[**Odin**](https://odin-lang.org/) (*Cross Platform*)  
+**Odin** is a general-purpose, compiled systems programming language designed as a modern, high-performance alternative to C. It focuses on simplicity, fast compilation, and data-oriented design rather than complex object-oriented hierarchies.
 </br></br>
 
 [**Ruby**](https://www.ruby-lang.org/en/) (*Cross Platform*)  
@@ -248,6 +281,7 @@ The [***LLVM***](https://en.wikipedia.org/wiki/LLVM) Compiler Infrastructure is 
 
 [**LiteIDE**](https://github.com/visualfc/liteide) (*Windows, Linux & macOS*)  
 LiteIDE is a lightweight, open-source, and dedicated integrated development environment (IDE) built specifically for the Go (Golang) programming language.
+</br></br>
 
 [**Microsoft Visual Studio**](https://visualstudio.microsoft.com/) (*Windows*)  
 [***Microsoft Visual Studio***](https://en.wikipedia.org/wiki/Visual_Studio) is the premier developer tool suite for developing application for any Microsoft based operating system. It also supports developing of other non Microsoft operating systems. It supports a number of languages with the most common being C/C++, C# and Visual Basic.
